@@ -13,8 +13,7 @@ const Properties = () => {
   const search = new URLSearchParams(location.search).get("search");
 
 const filteredData = (product|| []).filter(item => {
-  const matchCategory = category
-    ? item.category.toLowerCase() === category.toLowerCase()
+  const matchCategory = category? item.category.toLowerCase() === category.toLowerCase()
     : true;
   const matchSearch = search
     ? item.p.name.toLowerCase().includes(search.toLowerCase())

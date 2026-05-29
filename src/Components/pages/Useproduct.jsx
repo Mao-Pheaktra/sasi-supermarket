@@ -11,14 +11,12 @@ const [bar, setBar] = useState(false);
         fetch("https://mao-pheaktra.github.io/superapi/flutter.json")
           .then((res) => res.json())
           .then((item) => {
-            
             const products = item.flatMap((cat) =>
               cat.proper.map((p) => ({
               p,
                 category: cat.categ,
               }))
             );
-    
             setProduct(products);
             setLikes(Array(products.length).fill(false));
           })

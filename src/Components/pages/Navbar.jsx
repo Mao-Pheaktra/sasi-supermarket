@@ -60,7 +60,7 @@ const total=subtotal+delivery
             <img className="w-10 rounded-[50%]" src="https://i.pinimg.com/originals/10/55/71/1055714a9f5b283a94a03655032a0287.jpg" alt="" />
            </div>   
              
-          <button
+          <button 
             className="lg:hidden text-white text-3xl ml-3"
             onClick={() => setMenuOpen(true)}
           >

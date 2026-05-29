@@ -28,7 +28,7 @@ const toggleLike = (index) => {
         </div>
         </Link>
         <Link to="/properties?category=bread">
-        <div className='bg-white  w-[100px] h-[120px] rounded-3xl text-center grid gap-0' >
+        <div className='bg-white  w-25 h-25 rounded-3xl text-center grid gap-0' >
         <img className='object-cover p-4 relative' src="https://cdn-icons-png.flaticon.com/512/4241/4241664.png" alt="" />
         <h1 className='absolute mt-20 mx-6 '>Breads</h1>
         </div>
